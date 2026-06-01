@@ -1,0 +1,2 @@
+-keep class com.wispr.clone.WhisperBridge { *; }
+-keep class com.wispr.clone.GemmaBridge { *; }

@@ -1,0 +1,27 @@
+# Gradle / build output
+.gradle/
+build/
+app/build/
+app/.cxx/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Local machine config (SDK path, signing) — must never be committed
+local.properties
+*.keystore
+*.jks
+
+# Models are downloaded at runtime, never checked in
+*.gguf
+*.bin
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# NOTE: app/src/main/cpp/{llama.cpp,whisper.cpp} are git submodules, not ignored.
